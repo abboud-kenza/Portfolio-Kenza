@@ -1,0 +1,69 @@
+
+[
+    {
+        "titre": "Site de réservation hôtelière",
+        "categorie": "Développement Web",
+        "description": "Création d'un site web consacré à la réservation d'hôtels.",
+        "technologies": "HTML, CSS, JavaScript"
+    },
+    {
+        "titre": "Site web Café Délice",
+        "categorie": "Développement Web",
+        "description": "Création d'un site web de présentation pour un café.",
+        "technologies": "HTML, CSS, JavaScript"
+    },
+    {
+        "titre": "Application de gestion des étudiants",
+        "categorie": "Développement Android",
+        "description": "Application mobile permettant d'afficher la liste des étudiants, de supprimer un étudiant et de consulter ses détails.",
+        "technologies": "Java, Android Studio"
+    },
+    {
+        "titre": "Application Pokémon",
+        "categorie": "Développement Android",
+        "description": "Application mobile permettant de découvrir et de consulter les informations des Pokémon.",
+        "technologies": "Java, Android Studio"
+    },
+    {
+        "titre": "Logiciel de gestion de location de véhicules",
+        "categorie": "Développement logiciel",
+        "description": "Développement d'un logiciel destiné à la gestion des locations de véhicules.",
+        "technologies": "Java"
+    },
+    {
+        "titre": "Logiciel de location et réservation de robes",
+        "categorie": "Développement logiciel",
+        "description": "Application de gestion de la location et des réservations de robes.",
+        "technologies": "Java"
+    },
+    {
+        "titre": "Logiciel de gestion commerciale",
+        "categorie": "Développement logiciel",
+        "description": "Développement d'un logiciel de gestion commerciale.",
+        "technologies": "Java"
+    },
+    {
+        "titre": "Logiciel de gestion de restaurant",
+        "categorie": "Développement logiciel",
+        "description": "Application de gestion pour un restaurant et le suivi des réservations et des  ventes.",
+        "technologies": "Java"
+    },
+    {
+        "titre": "Projet CitéHub",
+        "categorie": "Développement logiciel",
+        "description": "Application C# pour la gestion des usagers, des ressources et des réservations.",
+        "technologies": "C#"
+    },
+    {
+        "titre": "Ouverture de porte avec STM32",
+        "categorie": "Systèmes embarqués",
+        "description": "Projet universitaire de commande d'ouverture d'une porte à l'aide d'une carte STM32.",
+        "technologies": "STM32, C"
+    },
+    {
+        "titre": "Commande de lampes à distance",
+        "categorie": "Systèmes embarqués",
+        "description": "Projet de commande à distance de lampes.",
+        "technologies": "Électronique, STM32"
+    }
+]

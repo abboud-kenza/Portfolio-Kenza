@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio professionnel de développeuse informatique et réseaux.">
+    <title>Portfolio | Développement informatique</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#accueil" class="logo">Mon Portfolio</a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#accueil" data-fr="Accueil" data-en="Home">Accueil</a></li>
+                <li><a href="#apropos" data-fr="À propos" data-en="About">À propos</a></li>
+                <li><a href="#competences" data-fr="Compétences" data-en="Skills">Compétences</a></li>
+                <li><a href="#experience" data-fr="Expérience" data-en="Experience">Expérience</a></li>
+                <li><a href="#projets" data-fr="Projets" data-en="Projects">Projets</a></li>
+                <li><a href="#contact" data-fr="Contact" data-en="Contact">Contact</a></li>
+            </ul>
+
+            <button id="language-button" class="language-button">EN</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero">
+            <div class="hero-content">
+                <p class="intro" data-fr="Bonjour, je suis" data-en="Hello, I am">Bonjour, je suis</p>
+                <h1>Kenza <span>Abboud</span></h1>
+                <h2 data-fr="Développeuse informatique, Analyste informatique"
+                    data-en="Software Developer. IT Analyst">
+                    Développeuse, Analyste informatique
+                </h2>
+                <p class="hero-description"
+                   data-fr="Passionnée par le développement logiciel, les technologies réseau et les systèmes embarqués. Je conçois des solutions informatiques pratiques et adaptées aux besoins."
+                   data-en="Passionate about software development, networking technologies and embedded systems. I build practical IT solutions adapted to real needs.">
+                    Passionnée par le développement logiciel, les technologies réseau et les systèmes embarqués. Je conçois des solutions informatiques pratiques et adaptées aux besoins.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projets" class="btn primary"
+                       data-fr="Voir mes projets" data-en="View my projects">Voir mes projets</a>
+                    <a href="#contact" class="btn secondary"
+                       data-fr="Me contacter" data-en="Contact me">Me contacter</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/ma-photo.png" alt="Photo de Kenza Abboud">
+            </div>
+        </section>
+
+        <section id="apropos" class="section about">
+            <div class="section-heading">
+                <p class="section-label" data-fr="Découvrez mon parcours" data-en="Discover my background">Découvrez mon parcours</p>
+                <h2 data-fr="À propos de moi" data-en="About me">À propos de moi</h2>
+            </div>
+
+            <p data-fr="Je suis diplômée en informatique. J'ai plus de trois ans d'expérience professionnelle dans le développement de logiciels et la gestion des systèmes d'information. Mon parcours m'a permis de travailler sur des applications de gestion, des plateformes de réservation, des bases de données et des projets électroniques avec STM32. Je poursuis actuellement des études en programmation informatique au Collège La Cité, à Ottawa."
+               data-en="I hold a degree in computer science, specializing in networks, mobility and embedded systems. I have over three years of professional experience in software development and information systems. My experience includes management applications, booking platforms, databases and STM32 electronic projects. I am currently studying Computer Programming at La Cité College in Ottawa.">
+                Je suis diplômée en informatique, spécialisée en réseaux, mobilité et systèmes embarqués. J'ai plus de trois ans d'expérience professionnelle dans le développement de logiciels et la gestion des systèmes d'information. Mon parcours m'a permis de travailler sur des applications de gestion, des plateformes de réservation, des bases de données et des projets électroniques avec STM32. Je poursuis actuellement des études en programmation informatique au Collège La Cité, à Ottawa.
+            </p>
+        </section>
+
+        <section id="competences" class="section">
+            <div class="section-heading">
+                <p class="section-label" data-fr="Mon savoir-faire" data-en="What I can do">Mon savoir-faire</p>
+                <h2 data-fr="Mes compétences" data-en="My skills">Mes compétences</h2>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <h3>Développement</h3>
+                    <p>Java, C#, JavaScript, PHP, HTML, CSS</p>
+                </article>
+
+<article class="skill-card">
+    <h3>Développement mobile Android</h3>
+    <p>
+        Java, Android Studio, création d'applications mobiles,
+       
+    </p>
+</article>
+
+                <article class="skill-card">
+                    <h3>Bases de données</h3>
+                    <p>SQL, MySQL, Firebird, Firebase, XML, JSON</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Réseaux informatiques</h3>
+                    <p>CCNA 1, 2 et 3, routage, commutation, configuration et dépannage réseau</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Outils et méthodes</h3>
+                    <p>Git, GitHub, UML, Merise, Windows, Linux, tests logiciels</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Systèmes embarqués</h3>
+                    <p>STM32, électronique et programmation de microcontrôleurs</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Analyse informatique</h3>
+                    <p>Analyse des besoins, conception, modélisation et gestion des systèmes d'information</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="experience" class="section experience">
+            <div class="section-heading">
+                <p class="section-label" data-fr="Mon parcours professionnel" data-en="My professional background">Mon parcours professionnel</p>
+                <h2 data-fr="Expériences et formation" data-en="Experience and education">Expériences et formation</h2>
+            </div>
+
+            <div class="timeline">
+                <article class="timeline-item">
+                    <span class="date">Déc. 2024 – Oct. 2025</span>
+                    <h3>Ingénieure informatique – Systèmes d'information</h3>
+                    <p>Direction des œuvres universitaires de Tizi Ouzou, Algérie</p>
+                </article>
+
+                <article class="timeline-item">
+                    <span class="date">Fév. 2022 – Déc. 2024</span>
+                    <h3>Développeuse logiciel</h3>
+                    <p>EURL SOFTSPACE, Tizi Ouzou, Algérie</p>
+                    <p>Développement de logiciels de gestion et de solutions de réservation.</p>
+                </article>
+
+                <article class="timeline-item">
+                    <span class="date">Mai 2026 – Aujourd'hui</span>
+                    <h3>Diplôme en programmation informatique</h3>
+                    <p>Collège La Cité, Ottawa, Canada</p>
+                </article>
+
+                <article class="timeline-item">
+                    <span class="date">2019 – 2021</span>
+                    <h3>Master en informatique</h3>
+                    <p>Réseaux, mobilité et systèmes embarqués – Université Mouloud Mammeri</p>
+                </article>
+
+                <article class="timeline-item">
+                    <span class="date">2015 – 2019</span>
+                    <h3>Licence en informatique</h3>
+                    <p>Systèmes d'information – Université Mouloud Mammeri</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="projets" class="section">
+            <div class="section-heading">
+                <p class="section-label" data-fr="Quelques réalisations" data-en="Selected work">Quelques réalisations</p>
+                <h2 data-fr="Mes projets" data-en="My projects">Mes projets</h2>
+            </div>
+
+            <div id="projects-container" class="projects-grid">
+                <p>Chargement des projets...</p>
+            </div>
+        </section>
+
+        <section id="certifications" class="section">
+            <div class="section-heading">
+                <p class="section-label">Formation complémentaire</p>
+                <h2>Certifications</h2>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <h3>Cisco CCNA 1</h3>
+                    <p>Introduction aux réseaux</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Cisco CCNA 2</h3>
+                    <p>Notions de commutation, routage et réseaux sans fil</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Cisco CCNA 3</h3>
+                    <p>Réseaux d'entreprise et sécurité</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Maintenance informatique</h3>
+                    <p>Maintenance matérielle des ordinateurs</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="section-heading">
+                <p class="section-label" data-fr="Travaillons ensemble" data-en="Let's work together">Travaillons ensemble</p>
+                <h2 data-fr="Me contacter" data-en="Contact me">Me contacter</h2>
+            </div>
+
+            <p data-fr="Vous avez une question ou une opportunité professionnelle ? N'hésitez pas à me contacter."
+               data-en="Have a question or a professional opportunity? Feel free to contact me.">
+                Vous avez une question ou une opportunité professionnelle ? N'hésitez pas à me contacter.
+            </p>
+
+            <a class="btn primary" href="mailto:kenza.abboud@email.com">Envoyer un courriel</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© <span id="year"></span> Kenza Abboud. Tous droits réservés.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
